@@ -34,6 +34,8 @@ At the core of my HomeLab runs Proxmox VE and Docker (LXC Container) nowadays to
 - 1x HUNSN RJ03, daily, 14d max (Intel N5105, 32GB RAM)
 - 1x DELL T320, runs weekly & daily merged (Intel Xeon, 96GB RAM)
 
+1x single node Pi5 for K3s Homelab.
+
 Storages:
 - Main> QNAP TVS-951X 3x 18TB EXOS
 - Bck> DSM7 🤫 (Terramaster) mixed 27TB usable
