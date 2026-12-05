@@ -78,7 +78,7 @@ Further project plans in the future :
 Do you run a HomeLab? What services do you host? How do you handle constant security updates, downtime and backups?
 
 
-<img width="2101" height="3736" alt="PVE-cluster-and-PBS" src="https://github.com/user-attachments/assets/e1f59955-0935-4e01-84e7-2c0d0d891070" />
+<img width="2101" height="3736" alt="PVE-cluster-and-PBS" src="https://github.com/mat-automation/mat-automation/blob/main/homelab-pve-cluster.jpg" />
 
 <img width="2101" height="3736" alt="PVE-overview" src="https://github.com/mat-automation/mat-automation/blob/main/3node-homelab-pve-cluster.jpg" />
 
