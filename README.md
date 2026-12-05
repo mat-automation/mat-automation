@@ -38,7 +38,7 @@ Storages:
 
 1x single node Pi5 for my K3s Homelab.
 
-A QNAP hosts all my personal data and runs automated weekly backups on to a Terramaster nested DSM7 🤫
+A QNAP hosts all my personal data and runs automated weekly backups on to a Terramaster nested DSM7 🤫 \
 Quarterly dumps go on to LTO5/6 tapes via Acronis Backup which were supposed to get swapped over regularly and stored externally.
 
 Routing and firewall is handled by an virt. OPNsense (incl. Zenarmor) and a few multi-gig switches.
