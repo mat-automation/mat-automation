@@ -26,9 +26,9 @@ I'm in love with my HomeLab because there is always something exciting and new t
 
 At the core of my HomeLab runs Proxmox VE and Docker (LXC Container) nowadays to serve several basic IT needs.
 
-3-node Proxmox VE Cluster w/ ceph for HA: Minisforum MS-01
-2x single node PVE nested PBS (Proxmox Backup Server):
-- 1x HUNSN RJ03, daily -> 7d
+3-node Proxmox VE Cluster w/ ceph for HA: Minisforum MS-01 \
+2x single node PVE nested PBS (Proxmox Backup Server): \
+- 1x HUNSN RJ03, daily -> 7d \
 - 1x DELL T320, weekly + daily merged
 
 Storages:
